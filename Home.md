@@ -1,1 +1,7 @@
-Welcome to the Readinizer wiki!
+# Welcome to the Readinizer wiki!
+***
+### Get Started
+
+
+## Download Readinizer
+***

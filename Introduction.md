@@ -13,4 +13,4 @@ This document is mostly based on Jessica Paynes article "Monitoring what matters
 
 ***
 <sup>1</sup> [GovCERT.ch, APTCaseRUAG(EspionageCaseatRUAG), Technical report, MELANI:GovCERT, May 2016](https://www.melani.admin.ch/melani/en/home/dokumentation/reports/technical-reports/technical-report_apt_case_ruag.htm)
-<sup>2</sup> [JessicaPayne, Monitoring what matters - Windows Event Forwarding for everyone(even if you already have a SIEM.), November 2015, Accessed: May 2019](https://blogs.technet.microsoft.com/jepayne/2015/11/23/monitoring-what-matters-windows-event-forwarding-for-everyone-even-if-you-already-have-a-siem/)
+<sup>2</sup> [JessicaPayne, Monitoring what matters - Windows Event Forwarding for everyone(even if you already have a SIEM.), November 2015](https://blogs.technet.microsoft.com/jepayne/2015/11/23/monitoring-what-matters-windows-event-forwarding-for-everyone-even-if-you-already-have-a-siem/)

@@ -1,6 +1,6 @@
 # What is Sysmon?
 Sysmon is a monitor service developed by Mark Russinovich and Thomas Garnier. They describe Sysmon as followed:
-> _System Monitor (Sysmon) is a Windows system service and device driver that, once installed on a system, remains resident across system reboots to monitor and log system activity to the Windows event log. It provides detailed information about process creations, network connections, and changes to file creation time._
+> _System Monitor (Sysmon) is a Windows system service and device driver that, once installed on a system, remains resident across system reboots to monitor and log system activity to the Windows event log. It provides detailed information about process creations, network connections, and changes to file creation time.<sup>1</sup>_
 
 # Why Sysmon?
 This is the conclusion to Sysmon from our study thesis: 
@@ -8,3 +8,6 @@ This is the conclusion to Sysmon from our study thesis:
 
 More detailed information can be found at [Sysmon](https://docs.microsoft.com/en-us/sysinternals/downloads/sysmon)
 
+
+***
+<sup>1</sup>[Mark Russinovich & Thomas Garnier, Sysmon v9.0, https://docs.microsoft.com/enus/sysinternals/downloads/sysmon, February 2019]

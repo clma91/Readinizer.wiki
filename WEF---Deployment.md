@@ -146,5 +146,5 @@ This will create a XML-file with the following content:
 
 ## Import the subscription with a XML-file 
    * Run an administrative command prompt and execute the following command to import a single subscription: `wecutil cs C:\path\to\filename.xml`
-   * To import multiple subscriptions defined as an XML-file run, an administrative command prompt and execute the following command: `for \%f in (C:\path\to\your\subscriptions\*.xml) do  wecutil cs "\%f"`
+   * To import multiple subscriptions defined as an XML-file run, an administrative command prompt and execute the following command:<br />`for \%f in (C:\path\to\your\subscriptions\*.xml) do  wecutil cs "\%f"`
    * The subscription "ReadinizerWEFRecommendation.xml" (see [Appendix B: ReadinizerWEFRecommendation.xml](https://github.com/clma91/Readinizer/wiki/Appendix-B:-ReadinizerWEFRecommendation.xml) which is based on [Appendix A: Event Log IDs](https://github.com/clma91/Readinizer/wiki/Appendix-A:-Event-Log-IDs)) defines event logs which should be audited with the Windows Event Collector for a better lateral movement analysis.

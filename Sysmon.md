@@ -10,4 +10,4 @@ More detailed information can be found at [Sysmon](https://docs.microsoft.com/en
 
 
 ***
-<sup>1</sup>[Mark Russinovich & Thomas Garnier, Sysmon v9.0,https://docs.microsoft.com/enus/sysinternals/downloads/sysmon, February 2019]
+<sup>1</sup>[Mark Russinovich & Thomas Garnier, Sysmon v9.0, https://docs.microsoft.com/enus/sysinternals/downloads/sysmon, February 2019]

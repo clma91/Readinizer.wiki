@@ -60,12 +60,13 @@ This piece of code checks if the service with the name Sysmon exist. If the serv
 
      )
     GOTO EOF`
+
 First the properties of the service are loaded and the property with the name "State" is searched. They are then provided with tokens and the third token, which contains the state, is compared with the string "Running". If the service exists, but is not yet running, the service is started with the command "net start Sysmon" and then the batch file is terminated. Otherwise the service is running and the batch file is terminated directly.
 
 ### Service is missing and needs to be installed
-`    :MissingInstallSysmon
-    ECHO Is missing, sysmon is beeing installed
-    IF NOT EXIST "C:\sysmon" (mkdir "C:\sysmon" & copy /v "\\domain.com\SYSVOL\domain.com\sysmon\config.xml" "C:\sysmon\config.xml")
+`:MissingInstallSysmon
+ECHO Is missing, sysmon is beeing installed
+IF NOT EXIST "C:\sysmon" (mkdir "C:\sysmon" & copy /v "\\domain.com\SYSVOL\domain.com\sysmon\config.xml" "C:\sysmon\config.xml")
     "\\domain.com\SYSVOL\domain.com\sysmon\sysmon.exe" -accepteula -i C:\sysmon\config.xml
     GOTO EOF`
 First it is checked whether the directory "C:\sysmon" exists. If this is not the case, this directory is created. The XML file "sysmon-configuration" is then copied into that directory. Subsequently the "Sysmon.exe" file is executed and Sysmon is installed with the defined configuration from the copied "sysmon-config" file.

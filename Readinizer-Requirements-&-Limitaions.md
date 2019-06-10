@@ -24,3 +24,10 @@ Since the October 2018 update, the RSAT is pre-installed on Windows Professional
 * The click on **Manage optional features**
 * Then click the **Add a feature** button.
 * Scroll down unti you see the **RSAT: Group Policy Management Tools** and install this feature.
+
+### SQLLocalDB
+To display the complexity of an Active Directory, the Readinizer needs a database. For this a lightweight database is used, a SQLLocalDB. To install the LocalDB download the SQL Server Express installer. It can be downloaded here:
+[SQL Server 2017 Express edition](https://www.microsoft.com/en-us/sql-server/sql-server-editions-express)
+After executing the downloaded installer, a installation type has to be selected. Choose **Download Media**
+* Select the **LocalDB**-toggle and select where the LocalDB-installer should be saved.
+* After this installer is downloaded, open it at the provided path. Install SQLLocalDB by using the installation wizard.

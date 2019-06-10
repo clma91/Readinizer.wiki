@@ -75,7 +75,7 @@ Apply this GPO to all your computers which you want to forward their events to t
 <br />
 <br />
 # WEF Subscription
-The last step is to create a proper subscription that defines which events the clients will forward to the WEC. Therefore, a template was defined according to the bachelor thesis. The included event log IDs can be shown in the \nameref{AppendixA}. 
+The last step is to create a proper subscription that defines which events the clients will forward to the WEC. Therefore, a template was defined according to the bachelor thesis. The included event log IDs can be shown in the [Appendix A: Event Log IDs](https://github.com/clma91/Readinizer/wiki/Appendix-A:-Event-Log-IDs). 
 
 There are two ways for defining a subscription - either you configure your subscription through the GUI or you import the subscription as a XML-file via the command line. This document describes both ways to give a good insight and to ensure maintainability when adjustments are needed.
 
@@ -148,4 +148,4 @@ This will create a XML-file with the following content:
 ## Import the subscription with a XML-file 
    * Run an administrative command prompt and execute the following command to import a single subscription: `wecutil cs C:\path\to\filename.xml`
    * To import multiple subscriptions defined as an XML-file run, an administrative command prompt and execute the following command: `for \%f in (C:\path\to\your\subscriptions\*.xml) do  wecutil cs "\%f"`
-   * The subscription "ReadinizerWEFRecommendation.xml" (see \ref{AppendixB} \nameref{AppendixB} which is based on \ref{AppendixA} \nameref{AppendixA}) defines event logs which should be audited with the Windows Event Collector for a better lateral movement analysis.
+   * The subscription "ReadinizerWEFRecommendation.xml" (see \ref{AppendixB} \nameref{AppendixB} which is based on [Appendix A: Event Log IDs](https://github.com/clma91/Readinizer/wiki/Appendix-A:-Event-Log-IDs)) defines event logs which should be audited with the Windows Event Collector for a better lateral movement analysis.

@@ -15,9 +15,9 @@ Answer the followed two questions ``Make these changes[y/n]`` with yes.
 ![Enable WinRM](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/enable-winrm.png)
 
 Do not close the administrative command prompt yet because it is needed in a further step.
-<\ br>
-<\ br>
-<\ br>
+<br />
+<br />
+<br />
 ## Enable Event Forwarding
 The next step is to enable "Event Forwarding". Open the "Event Viewer" either by enter ``WIN + x`` or by open "Run" (``WIN + r``) and enter ``
 

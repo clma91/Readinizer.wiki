@@ -31,7 +31,7 @@ In the "Event Viewer" click on "Subscriptions" and confirm with yes.
 ## Group Policy Objects for the subscribers
 In order for the clients to also send their events to the configured WEC, a corresponding GPO must be defined. For the creation of this GPO, however, information is required in advance.
 
-Use the administrative command prompt and execute the following command: `wevtutil gl security`
+Use the administrative command prompt and execute the following command:<br />`wevtutil gl security`<br />
 
 This command will give us the information about the "Security Event Log" where the permissions on the log are stored. Copy out `channelAccess` from `BAG:SYD...` through the last parenthesis and put it into a Notepad:
 

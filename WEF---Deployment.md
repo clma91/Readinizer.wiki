@@ -82,13 +82,13 @@ There are two ways for defining a subscription - either you configure your subsc
 1. Define a subscription through the GUI<br />
    * Open the "Event Viewer" either by enter `WIN + x` or by open "Run" (`WIN + r`) and enter `eventvwr`.<br />
    * Click "Create Subscription" within the tab "Actions" on the left hand side of the Event Viewer.<br />
-   * Enter a proper name for your new subscription and choose if the events get pulled ("Collector initiated") or pushed ("Source computer initiated" - recommended).<br />![Subscription Properties](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp1.png)<br /><br />
-   * Click on "Select Computer Groups..." and choose which computers should follow their events to the WEC. In our template the groups "Domain Controllers" and "Domain Computers" are included, which should cover a wide part of the Active Directory.<br />![Subscription Computer Groups](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp2.png)<br /><br />
-   * Within the next step we will configure the query filter which defines the events that get forwarded by the subscribed clients, therefore open "Select Events..". Select the setting "By log" and then "Security" or whatever you want to log. Afterwards select the Event ID which you want to track. Click "OK" when finished.<br />![Subscription Query Filter](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp3.png)<br /><br />
+   * Enter a proper name for your new subscription and choose if the events get pulled ("Collector initiated") or pushed ("Source computer initiated" - recommended).<br /><br />![Subscription Properties](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp1.png)<br /><br />
+   * Click on "Select Computer Groups..." and choose which computers should follow their events to the WEC. In our template the groups "Domain Controllers" and "Domain Computers" are included, which should cover a wide part of the Active Directory.<br /><br />![Subscription Computer Groups](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp2.png)<br /><br />
+   * Within the next step we will configure the query filter which defines the events that get forwarded by the subscribed clients, therefore open "Select Events..". Select the setting "By log" and then "Security" or whatever you want to log. Afterwards select the Event ID which you want to track. Click "OK" when finished.<br /><br />![Subscription Query Filter](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp3.png)<br /><br />
    * The last step is to define the delivery mode. You can select between the following options:<br />
       * Normal: Ensures reliability and does not conserve bandwidth (batch timeout 15 minutes with 5 items)<br />
       * Minimize bandwidth: Ensures bandwidth (batch timout 6 hours)<br />
-      * Minimize latency: Ensures minimal delay of event delivering<br />![Subscription Advanced Settings](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp4.png)<br />
+      * Minimize latency: Ensures minimal delay of event delivering<br /><br />![Subscription Advanced Settings](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp4.png)<br />
 
 
 

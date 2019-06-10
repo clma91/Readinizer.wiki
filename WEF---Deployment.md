@@ -20,7 +20,7 @@ Do not close the administrative command prompt yet because it is needed in a fur
 <br />
 <br />
 ## Enable Event Forwarding
-The next step is to enable "Event Forwarding". Open the "Event Viewer" either by enter ``WIN + x`` or by open "Run" (``WIN + r``) and enter ``
+The next step is to enable "Event Forwarding". Open the "Event Viewer" either by enter ``WIN + x`` or by open "Run" (``WIN + r``) and "enter"
 
 In the "Event Viewer" click on "Subscriptions" and confirm with yes.
 
@@ -61,7 +61,6 @@ The next step is to create the actual GPO. There are two settings to be configur
    * Right click on `Services` and create a new Service (`New > Service`)
    * Set the "Startup" to "Automatic"
    * Set the "Service action" to "Start service"
-\end{itemize}
 
 ![Enable WinRM Service](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/gpoService.png)
 <br />

@@ -137,9 +137,9 @@ This will create a XML-file with the following content:
 ```
 * **SubscriptionId:** Subscription name
 * **SubscriptionType:** Clients which listens on subscriptions of the WEC (defined in the GPO \ref{SubscriptionGPO} \nameref{SubscriptionGPO}) will pull the subscription (does not mean pull procedure regarding event forwarding)
-* **ConfigurationMode:* Defines the delivery mode options (normal, minimize bandwidth, minimize latency) 
-* **Delivery Mode="<Mode>":* Defines the delivery mode (pull/push)
-* **Query:* Defines the query which EventIDs are forwarded
-* **ReadExistingEvents:* Defines if existing events should be forwarded (`true`) or only new ones (`false`)
-* **LogFile:* Defines where the events - which the clients forwarded to the WEC - should be saved (you can define your own .evtx-File for each subscription)
-* **AllowedSourceDomainComputers:*  Defines which computers should listen to this subscription. If you have multiple domains, you have to get the identifiers of every domain connecting to your Windows Event Collector (WEC). The most simple way to do this is to make a new subscription from the GUI and export -> then copy the identifiers and import the new file. With the identifier of the above XML "Domain Users" and "Domain Computers" will listen to this subscription.
+* **ConfigurationMode:** Defines the delivery mode options (normal, minimize bandwidth, minimize latency) 
+* **Delivery Mode="<Mode>":** Defines the delivery mode (pull/push)
+* **Query:** Defines the query which EventIDs are forwarded
+* **ReadExistingEvents:** Defines if existing events should be forwarded (`true`) or only new ones (`false`)
+* **LogFile:** Defines where the events - which the clients forwarded to the WEC - should be saved (you can define your own .evtx-File for each subscription)
+* **AllowedSourceDomainComputers:**  Defines which computers should listen to this subscription. If you have multiple domains, you have to get the identifiers of every domain connecting to your Windows Event Collector (WEC). The most simple way to do this is to make a new subscription from the GUI and export -> then copy the identifiers and import the new file. With the identifier of the above XML "Domain Users" and "Domain Computers" will listen to this subscription.

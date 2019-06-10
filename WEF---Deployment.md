@@ -91,8 +91,9 @@ There are two ways for defining a subscription - either you configure your subsc
 <br />
 <br />
 This settings can now be exported with the command (no administrative rights needed):
+<br />
 `wecutil gs SubscriptionName /f:xml > filename.xml`
-
+<br />
 This will create a XML-file with the following content:
 
 ```xml

@@ -16,7 +16,7 @@ The Sysmon configuration is used to make deployment easier and to filter capture
 
 # Batch File
 The batch file is the logical component of the deployment. It checks if Sysmon is already installed and if the service is running or not. This is the code contained in the batch file.
-`
+```
 @echo off
 
     SC QUERY Sysmon > NUL
@@ -42,19 +42,19 @@ The batch file is the logical component of the deployment. It checks if Sysmon i
     
     :EOF
     END && EXIT
-`
+```
 
 ## What it does...
 ### Check if service exists
-`
+```
 SC QUERY Sysmon > NUL
     IF ERRORLEVEL 1 GOTO Missing
     ECHO Sysmon exists
-`
+```
 This piece of code checks if the service with the name Sysmon exist. If the service is not found, the errorlevel is set to 1 and the "Missing" code is executed. If the service is found, the errorlevel is set to 0 and the message Sysmon exists will display. The code continues to run and will check, as in the sector "Check the status of the service" shows, the status of the service.
 
 ### Check the status of the service
-` 
+``` 
 FOR /F "TOKENS=3 DELIMS=: " %%S in ('SC QUERY "Sysmon" ^| FINDSTR "STATE"') DO (
       IF /I "%%S" NEQ "RUNNING" ( 
       ECHO Sysmon is not running
@@ -65,18 +65,18 @@ FOR /F "TOKENS=3 DELIMS=: " %%S in ('SC QUERY "Sysmon" ^| FINDSTR "STATE"') DO (
 
      )
     GOTO EOF
-`
+```
 
 First the properties of the service are loaded and the property with the name "State" is searched. They are then provided with tokens and the third token, which contains the state, is compared with the string "Running". If the service exists, but is not yet running, the service is started with the command "net start Sysmon" and then the batch file is terminated. Otherwise the service is running and the batch file is terminated directly.
 
 ### Service is missing and needs to be installed
-`
+```
 :MissingInstallSysmon
 ECHO Is missing, sysmon is beeing installed
 IF NOT EXIST "C:\sysmon" (mkdir "C:\sysmon" & copy /v "\\domain.com\SYSVOL\domain.com\sysmon\config.xml" "C:\sysmon\config.xml")
     "\\domain.com\SYSVOL\domain.com\sysmon\sysmon.exe" -accepteula -i C:\sysmon\config.xml
     GOTO EOF
-`
+```
 First it is checked whether the directory "C:\sysmon" exists. If this is not the case, this directory is created. The XML file "sysmon-configuration" is then copied into that directory. Subsequently the "Sysmon.exe" file is executed and Sysmon is installed with the defined configuration from the copied "sysmon-config" file.
 
 # Group Policy Object

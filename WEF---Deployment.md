@@ -89,6 +89,49 @@ There are two ways for defining a subscription - either you configure your subsc
       * Normal: Ensures reliability and does not conserve bandwidth (batch timeout 15 minutes with 5 items)<br />
       * Minimize bandwidth: Ensures bandwidth (batch timout 6 hours)<br />
       * Minimize latency: Ensures minimal delay of event delivering<br /><br />![Subscription Advanced Settings](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp4.png)<br />
+<br />
+<br />
+This settings can now be exported with the command (no administrative rights needed): 
+`wecutil gs "Subscription name" /f:xml > filename.xml`
 
-
-
+This will create a XML-file with the following content:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<Subscription xmlns="http://schemas.microsoft.com/2006/03/windows/events/subscription">
+    <SubscriptionId>Audit Account Lockout</SubscriptionId>
+    <SubscriptionType>SourceInitiated</SubscriptionType>
+    <Description></Description>
+    <Enabled>true</Enabled>
+    <Uri>http://schemas.microsoft.com/wbem/wsman/1/windows/EventLog</Uri>
+    <ConfigurationMode>MinLatency</ConfigurationMode>
+    <Delivery Mode="Push">
+        <Batching>
+            <MaxLatencyTime>30000</MaxLatencyTime>
+        </Batching>
+        <PushSettings>
+            <Heartbeat Interval="3600000"/>
+        </PushSettings>
+    </Delivery>
+    <Query>
+        <£!£[CDATA[
+            <QueryList>
+                <Query Id="0">
+                    <Select Path="Security">*[System[(EventID=4625)]]</Select>
+                </Query>
+            </QueryList>
+        ]]>
+    </Query>
+    <ReadExistingEvents>true</ReadExistingEvents>
+    <TransportName>HTTP</TransportName>
+    <ContentFormat>RenderedText</ContentFormat>
+    <Locale Language="en-US"/>
+    <LogFile>ForwardedEvents</LogFile>
+    <PublisherName>Microsoft-Windows-EventCollector</PublisherName>
+    <AllowedSourceNonDomainComputers>
+        <AllowedIssuerCAList></AllowedIssuerCAList>
+    </AllowedSourceNonDomainComputers>
+    <AllowedSourceDomainComputers>
+        O:NSG:BAD:P(A;;GA;;;DC)(A;;GA;;;DD)S: 
+    </AllowedSourceDomainComputers>
+</Subscription>   
+```

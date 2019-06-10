@@ -50,17 +50,16 @@ The batch file is the logical component of the deployment. It checks if Sysmon i
 This piece of code checks if the service with the name Sysmon exist. If the service is not found, the errorlevel is set to 1 and the "Missing" code is executed. If the service is found, the errorlevel is set to 0 and the message Sysmon exists will display. The code continues to run and will check, as in the sector "Check the status of the service" shows, the status of the service.
 
 ### Check the status of the service
-`FOR /F "TOKENS=3 DELIMS=: " %%S IN ('SC QUERY "Sysmon" ^| FINDSTR "STATE"') DO (
-        IF /I "%%S" NEQ "RUNNING" ( 
-        ECHO Sysmon is not running
-        GOTO StartService
-        net start Sysmon
-        GOTO EOF
-        )
+` FOR /F "TOKENS=3 DELIMS=: " %%S in ('SC QUERY "Sysmon" ^| FINDSTR "STATE"') DO (
+      IF /I "%%S" NEQ "RUNNING" ( 
+      ECHO Sysmon is not running
+      net start Sysmon
+      GOTO EOF)
+    
+      ECHO Sysmon is running
 
-        ECHO Sysmon is running
-    )
-  GOTO EOF`
+     )
+    GOTO EOF`
 First the properties of the service are loaded and the property with the name "State" is searched. They are then provided with tokens and the third token, which contains the state, is compared with the string "Running". If the service exists, but is not yet running, the service is started with the command "net start Sysmon" and then the batch file is terminated. Otherwise the service is running and the batch file is terminated directly.
 
 ### Service is missing and needs to be installed
@@ -71,7 +70,7 @@ First the properties of the service are loaded and the property with the name "S
     GOTO EOF`
 First it is checked whether the directory "C:\sysmon" exists. If this is not the case, this directory is created. The XML file "sysmon-configuration" is then copied into that directory. Subsequently the "Sysmon.exe" file is executed and Sysmon is installed with the defined configuration from the copied "sysmon-config" file.
 
-#Group Policy Object
+# Group Policy Object
 Create a new Group Policy on your domain controller and link it to your domain. Right click on the newly created GPO and choose _Edit_. Then navigate to **Computer Configuration} --> Preferences -->  Control Panel Setting**. Right click on Scheduled Tasks or inside the Scheduled Tasks window, select _New_ and choose _Scheduled Task (At least Windows 7)_.
 ![New Task](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/SysmonManual/new_task.PNG)
 

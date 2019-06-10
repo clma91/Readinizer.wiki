@@ -92,7 +92,9 @@ There are two ways for defining a subscription - either you configure your subsc
 <br />
 This settings can now be exported with the command (no administrative rights needed):
 <br />
-``wecutil gs SubscriptionName /f:xml > filename.xml``
+```
+   wecutil gs SubscriptionName /f:xml > filename.xml
+```
 <br />
 This will create a XML-file with the following content:
 
@@ -137,7 +139,7 @@ This will create a XML-file with the following content:
 </Subscription>   
 ```
 * **SubscriptionId:** Subscription name
-* **SubscriptionType:** Clients which listens on subscriptions of the WEC (defined in the GPO \ref{SubscriptionGPO} \nameref{SubscriptionGPO}) will pull the subscription (does not mean pull procedure regarding event forwarding)
+* **SubscriptionType:** Clients which listens on subscriptions of the WEC will pull the subscription (does not mean pull procedure regarding event forwarding)
 * **ConfigurationMode:** Defines the delivery mode options (normal, minimize bandwidth, minimize latency) 
 * **Delivery Mode="<Mode>":** Defines the delivery mode (pull/push)
 * **Query:** Defines the query which EventIDs are forwarded

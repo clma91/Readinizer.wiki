@@ -5,7 +5,7 @@ If another folder is used, it is important to keep the access permissions restri
 
 # Sysmon Executable
 Add a Sysmon executable to the created domain folder, can be downloaded here: [Sysmon](https://docs.microsoft.com/en-us/sysinternals/downloads/sysmon)
-## _(Optional)_} Change Service Name
+## _(Optional)_ Change Service Name
 For security reasons it is recommended to rename the Sysmon service to make it more difficult for an attacker to detect Sysmon. To do so, just change the name of the executable, for example to "DefinitelyNotSysmon.exe". This will then be the name of the service.
 ![DefinitelyNotSysmon](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/SysmonManual/DefinitelyNotSysmon.PNG)
 
@@ -60,9 +60,8 @@ FOR /F "TOKENS=3 DELIMS=: " %%S in ('SC QUERY "Sysmon" ^| FINDSTR "STATE"') DO (
       ECHO Sysmon is not running
       net start Sysmon
       GOTO EOF)
-    
-      ECHO Sysmon is running
 
+      ECHO Sysmon is running
      )
     GOTO EOF
 ```
@@ -82,4 +81,7 @@ First it is checked whether the directory "C:\sysmon" exists. If this is not the
 # Group Policy Object
 Create a new Group Policy on your domain controller and link it to your domain. Right click on the newly created GPO and choose _Edit_. Then navigate to **Computer Configuration} --> Preferences -->  Control Panel Setting**. Right click on Scheduled Tasks or inside the Scheduled Tasks window, select _New_ and choose _Scheduled Task (At least Windows 7)_.
 ![New Task](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/SysmonManual/new_task.PNG)
+Now configure the general settings, give the task a name and choose a user which will execute the task. We recommend to use the user *System*, to install or start the Sysmon service administrator rights are needed. Set "Configure for:" to "Windows 7, Windows Server 2008R2", this setting also worked with Windows 10 and Windows Server 2016 during our tests.
+
+
 

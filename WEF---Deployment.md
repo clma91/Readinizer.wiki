@@ -91,7 +91,7 @@ There are two ways for defining a subscription - either you configure your subsc
 <br />
 <br />
 This settings can now be exported with the command (no administrative rights needed):
-```
+```powershell
 wecutil gs SubscriptionName /f:xml > filename.xml
 ```
 This will create a XML-file with the following content:

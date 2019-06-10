@@ -9,7 +9,7 @@ WEF is a passive system with regard to event logging, which ensures the complete
 
 > _Unfortunately, log files at RUAG only go back until September 2014, where we still see C&C activity. Additionally, many suspicious devices have been reinstalled in the meantime; Hence we cannot determine the initial attack vector. <sup>1</sup>_ 
 
-This document is mostly based on Jessica Paynes article "Monitoring what matters – Windows Event Forwarding for everyone (even if you already have a SIEM.)" <sup>2</sup>
+This manual is mostly based on Jessica Paynes article "Monitoring what matters – Windows Event Forwarding for everyone (even if you already have a SIEM.)" <sup>2</sup>
 
 ***
 <sup>1</sup> [GovCERT.ch, APTCaseRUAG(EspionageCaseatRUAG), Technical report, MELANI:GovCERT, May 2016](https://www.melani.admin.ch/melani/en/home/dokumentation/reports/technical-reports/technical-report_apt_case_ruag.htm)

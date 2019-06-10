@@ -38,3 +38,12 @@ This command will give us the information about the "Security Event Log" where t
 ![Information about the Security Event Log](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/securityEventLog.png)
 
 If your output does not include `(A;;0x1;;;NS)` at the end - like depicted - append it to your temporary stored one in Notepad.
+<br />
+<br />
+The next step is to create the actual GPO. There are two settings to be configured:
+
+1. Register your created WEC for the clients: 
+   * Edit the GPO and go to: `Computer Configuration > Policies > Admin Templates>Windows Components > Event Forwarding > Configure target subscription manager`
+   * Enter: `Server=http://<FQDN-WEC>:5985/wsman/SubscriptionManager/WEC,Refresh=n`
+   * Modify `<FQDN-WEC>` with the FQDN of your created WEC
+   * Modify the refresh interval `Refresh=n` where `n` is in seconds (e.g. `Refresh=1800` means that every 30minutes the clients will check for new subscriptions)

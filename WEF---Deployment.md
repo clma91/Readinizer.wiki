@@ -80,21 +80,21 @@ The last step is to create a proper subscription that defines which events the c
 There are two ways for defining a subscription - either you configure your subscription through the GUI or you import the subscription as a XML-file via the command line. This document describes both ways to give a good insight and to ensure maintainability when adjustments are needed.
 
 1. Define a subscription through the GUI
-1.2 Open the "Event Viewer" either by enter `WIN + x` or by open "Run" (`WIN + r`) and enter `eventvwr`.
-1.3 Click "Create Subscription" within the tab "Actions" on the left hand side of the Event Viewer.
-1.4 Enter a proper name for your new subscription and choose if the events get pulled ("Collector initiated") or pushed ("Source computer initiated" - recommended).
+   1.2 Open the "Event Viewer" either by enter `WIN + x` or by open "Run" (`WIN + r`) and enter `eventvwr`.
+   1.3 Click "Create Subscription" within the tab "Actions" on the left hand side of the Event Viewer.
+   1.4 Enter a proper name for your new subscription and choose if the events get pulled ("Collector initiated") or pushed ("Source computer initiated" - recommended).
 
 ![Subscription Properties](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp1.png)
 
-1.5 Click on "Select Computer Groups..." and choose which computers should follow their events to the WEC. In our template the groups "Domain Controllers" and "Domain Computers" are included, which should cover a wide part of the Active Directory.
+   1.5 Click on "Select Computer Groups..." and choose which computers should follow their events to the WEC. In our template the groups "Domain Controllers" and "Domain Computers" are included, which should cover a wide part of the Active Directory.
 
 ![Subscription Computer Groups](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp2.png)
 
-1.6 Within the next step we will configure the query filter which defines the events that get forwarded by the subscribed clients, therefore open "Select Events..". Select the setting "By log" and then "Security" or whatever you want to log. Afterwards select the Event ID which you want to track. Click "OK" when finished.
+   1.6 Within the next step we will configure the query filter which defines the events that get forwarded by the subscribed clients, therefore open "Select Events..". Select the setting "By log" and then "Security" or whatever you want to log. Afterwards select the Event ID which you want to track. Click "OK" when finished.
 
 ![Subscription Query Filter](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp3.png)
 
-1.7 The last step is to define the delivery mode. You can select between the following options:
+   1.7 The last step is to define the delivery mode. You can select between the following options:
       * Normal: Ensures reliability and does not conserve bandwidth (batch timeout 15 minutes with 5 items)
       * Minimize bandwidth: Ensures bandwidth (batch timout 6 hours)
       * Minimize latency: Ensures minimal delay of event delivering

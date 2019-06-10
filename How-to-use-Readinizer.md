@@ -36,3 +36,36 @@ Execute the Readinizer.exe as an administrator. After a few seconds the Readiniz
 5. The status of the setting, a green checkmark if matching, a red cross if there is no match, a orange exclamation mark if undefined.
 6. A list of organization units that are member in this group of identical security settings. A click on the name opens a more detailed overview of the organization unit.
 7. This button brings you back to the domain result overview.
+
+## Organizational Unit Result Screen
+![Organizational Unit Result Screen](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/UserManual/ouscreen.png)
+1. The name of the Organizational Unit that is displayed.
+2. The name of the Group Policy Object which set this setting.
+3. The name of the setting.
+4. The target value of the setting.
+5. The current value of the setting.
+6. The status of the setting, a green checkmark if matching, a red cross if no there is match, a orange exclamation mark if undefined.
+7. This button brings you back to the group of identical security settings result overview.
+
+## Sysmon Result Screen
+![Sysmon Result Screen](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/UserManual/sysmonscreen.png)
+1. The percentage of computers on the network on which Sysmon is installed is displayed in a pie chart.
+2. List of computer on which sysmon is installed.
+3. List of computer on which sysmon is not installed.
+4. This button brings you back to the forest result overview.
+
+## Navigationbar
+![Navigationbar](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/UserManual/navfile.png)
+1. Close: Terminates the application
+2. New Analysis: Truncates the database, prepares the Readinizer for a new analysis
+
+## Export
+![Export](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/UserManual/navexport.png)
+1. Export Grouped Security Settings: Exports the collected and analyzed data to a JSON file to a specified path
+
+## Help
+![Help](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/UserManual/navhelp.png)
+1. User Manual: Contains a link to this document
+2. Central Logging: Contains a link to a guide on how to implement central logging
+3. Sysmon: Contains a link to a guide on how to install Sysmon over an entire fleet through Group Policy Objects
+4. Optimized GPO: Contains a link to the recommend Group Policy File

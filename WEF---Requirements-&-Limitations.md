@@ -8,9 +8,9 @@ The following limitations have been derived from microsoft \footnote{Further inf
 * The registry size of the WEC can increase to an unmanageable size over time. Because for every client - which connects to a WEF subscription - a registry key is created in order to store bookmark and source heartbeat information. Unfortunately, inactive or no longer existing clients are not removed. A quote from Microsoft in this regard:
 
 
-> * _When a subscription has >1000 WEF sources connect to it [...] Event Viewer can become unresponsive for a few minutes when selecting the Subscriptions node in the left-navigation, but will function normally afterwards. <sub>1</sub>_
-> * _At >50,000 lifetime WEF sources, Event Viewer is no longer an option and wecutil.exe (included with Windows) must be used to configure and manage subscriptions. <sub>1</sub>_
-> * _At >100,000 lifetime WEF sources, the registry will not be readable and the WEC server will likely have to be rebuilt. <sub>1</sub>_
+> * _When a subscription has >1000 WEF sources connect to it [...] Event Viewer can become unresponsive for a few minutes when selecting the Subscriptions node in the left-navigation, but will function normally afterwards. <sup>1</sup>_
+> * _At >50,000 lifetime WEF sources, Event Viewer is no longer an option and wecutil.exe (included with Windows) must be used to configure and manage subscriptions. <sup>1</sup>_
+> * _At >100,000 lifetime WEF sources, the registry will not be readable and the WEC server will likely have to be rebuilt. <sup>1</sup>_
 
 
 \subsection{Additional Information}
@@ -22,4 +22,4 @@ The following limitations have been derived from microsoft \footnote{Further inf
 \end{itemize}
 
 ***
-<sub>1</sub> [Microsoft, Use Windows Event Forwarding to help with intrusion detection, February 2019](https://docs.microsoft.com/en-us/windows/security/threat-protection/use-windows-event-forwarding-to-assist-in-intrusion-detection)
+<sup>1</sup> [Microsoft, Use Windows Event Forwarding to help with intrusion detection, February 2019](https://docs.microsoft.com/en-us/windows/security/threat-protection/use-windows-event-forwarding-to-assist-in-intrusion-detection)

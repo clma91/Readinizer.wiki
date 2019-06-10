@@ -56,16 +56,16 @@ Execute the Readinizer.exe as an administrator. After a few seconds the Readiniz
 
 ## Navigationbar
 ![Navigationbar](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/UserManual/navfile.png)
-1. Close: Terminates the application
-2. New Analysis: Truncates the database, prepares the Readinizer for a new analysis
+* Close: Terminates the application
+* New Analysis: Truncates the database, prepares the Readinizer for a new analysis
 
 ## Export
 ![Export](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/UserManual/navexport.png)
-1. Export Grouped Security Settings: Exports the collected and analyzed data to a JSON file to a specified path
+* Export Grouped Security Settings: Exports the collected and analyzed data to a JSON file to a specified path
 
 ## Help
 ![Help](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/UserManual/navhelp.png)
-1. User Manual: Contains a link to this document
-2. Central Logging: Contains a link to a guide on how to implement central logging
-3. Sysmon: Contains a link to a guide on how to install Sysmon over an entire fleet through Group Policy Objects
-4. Optimized GPO: Contains a link to the recommend Group Policy File
+* User Manual: Contains a link to this document
+* Central Logging: Contains a link to a guide on how to implement central logging
+* Sysmon: Contains a link to a guide on how to install Sysmon over an entire fleet through Group Policy Objects
+* Optimized GPO: Contains a link to the recommend Group Policy File

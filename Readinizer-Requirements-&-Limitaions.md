@@ -18,5 +18,5 @@ For computers with Windows 10 Version 1803 and older the RSAT can be downloaded 
 
 The installation is simple and self-explanatory.
 
-####Version 1809 and newer
-Since the October 2018 update, the RSAT is pre-installed on Windows Professional machines. However, it still has to be activated. To do so open on your system > Settings --> App> 
+#### Version 1809 and newer
+Since the October 2018 update, the RSAT is pre-installed on Windows Professional machines. However, it still has to be activated. To do so open on your system  _Settings --> App_

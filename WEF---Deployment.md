@@ -47,3 +47,5 @@ The next step is to create the actual GPO. There are two settings to be configur
    * Enter: `Server=http://<FQDN-WEC>:5985/wsman/SubscriptionManager/WEC,Refresh=n`
    * Modify `<FQDN-WEC>` with the FQDN of your created WEC
    * Modify the refresh interval `Refresh=n` where `n` is in seconds (e.g. `Refresh=1800` means that every 30minutes the clients will check for new subscriptions)
+
+![Configure GPO - Define WEC](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/wecServer.png)

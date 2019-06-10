@@ -3,9 +3,8 @@ Choose a system (preferably a "Windows Server 2012R2" or above) for the WEC.
 
 
 **Note:** Keep in mind that the logs should not be made accessible to all users! In the best case, a dedicated server to which only certain users have access is used as the WEC.
-<\ br>
-<\ br>
-<\ br>
+
+
 ## Enable WinRM
 To be able to receive events the Windows Remote Management Service (WinRM) must be enabled. 
 
@@ -16,8 +15,9 @@ Answer the followed two questions ``Make these changes[y/n]`` with yes.
 ![Enable WinRM](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/enable-winrm.png)
 
 Do not close the administrative command prompt yet because it is needed in a further step.
-
-
+<\ br>
+<\ br>
+<\ br>
 ## Enable Event Forwarding
 The next step is to enable "Event Forwarding". Open the "Event Viewer" either by enter ``WIN + x`` or by open "Run" (``WIN + r``) and enter ``
 

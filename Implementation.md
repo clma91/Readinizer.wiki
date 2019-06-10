@@ -80,8 +80,16 @@ First it is checked whether the directory "C:\sysmon" exists. If this is not the
 
 # Group Policy Object
 Create a new Group Policy on your domain controller and link it to your domain. Right click on the newly created GPO and choose _Edit_. Then navigate to **Computer Configuration} --> Preferences -->  Control Panel Setting**. Right click on Scheduled Tasks or inside the Scheduled Tasks window, select _New_ and choose _Scheduled Task (At least Windows 7)_.
-![New Task](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/SysmonManual/new_task.PNG)
+![Scheduled Task](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/SysmonManual/scheduled_task_create.png)
+
 Now configure the general settings, give the task a name and choose a user which will execute the task. We recommend to use the user *System*, to install or start the Sysmon service administrator rights are needed. Set "Configure for:" to "Windows 7, Windows Server 2008R2", this setting also worked with Windows 10 and Windows Server 2016 during our tests.
+![New Task](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/SysmonManual/new_task.PNG)
 
+Change to the tab **Trigger**. Click on _New_ to generate a new Trigger for the task. With this settings it is checked once a day if Sysmon is installed or if there is an update.
+![Trigger](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/SysmonManual/trigger.PNG)
 
+On the tab **Action** it is defines what to do. Click on _New_, set the _Action_ to _Start a program_ and enter the path to the sysmon-install.bat file on the domain folder.
+![Action](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/SysmonManual/action.PNG)
 
+_(Optional)_ Enable the _Allow task to be run on demand_ to manually trigger the task on an computer. This makes testing easier.
+![On demand](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/SysmonManual/ondemand.PNG)

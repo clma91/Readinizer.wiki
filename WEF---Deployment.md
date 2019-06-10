@@ -79,7 +79,7 @@ The last step is to create a proper subscription that defines which events the c
 
 There are two ways for defining a subscription - either you configure your subscription through the GUI or you import the subscription as a XML-file via the command line. This document describes both ways to give a good insight and to ensure maintainability when adjustments are needed.
 
-1. Define a subscription through the GUI<br />
+## Define a subscription through the GUI<br />
    * Open the "Event Viewer" either by enter `WIN + x` or by open "Run" (`WIN + r`) and enter `eventvwr`.<br />
    * Click "Create Subscription" within the tab "Actions" on the left hand side of the Event Viewer.<br />
    * Enter a proper name for your new subscription and choose if the events get pulled ("Collector initiated") or pushed ("Source computer initiated" - recommended).<br /><br />![Subscription Properties](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp1.png)<br /><br />
@@ -145,7 +145,7 @@ This will create a XML-file with the following content:
 * **AllowedSourceDomainComputers:**  Defines which computers should listen to this subscription. If you have multiple domains, you have to get the identifiers of every domain connecting to your Windows Event Collector (WEC). The most simple way to do this is to make a new subscription from the GUI and export -> then copy the identifiers and import the new file. With the identifier of the above XML "Domain Users" and "Domain Computers" will listen to this subscription.
 
 
-2. Import the subscription with a XML-file 
+## Import the subscription with a XML-file 
    * Run an administrative command prompt and execute the following command to import a single subscription: `wecutil cs C:\path\to\filename.xml`
    * To import multiple subscriptions defined as an XML-file run, an administrative command prompt and execute the following command: `for \%f in (C:\path\to\your\subscriptions\*.xml) do  wecutil cs "\%f"`
    * The subscription "ReadinizerWEFRecommendation.xml" (see \ref{AppendixB} \nameref{AppendixB} which is based on \ref{AppendixA} \nameref{AppendixA}) defines event logs which should be audited with the Windows Event Collector for a better lateral movement analysis.

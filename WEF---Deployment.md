@@ -12,3 +12,5 @@ To be able to receive events the Windows Remote Management Service (WinRM) must 
 Run an administrative command prompt and execute the following command: ``winrm qc``
 
 Answer the followed two questions ``Make these changes[y/n]`` with yes.
+![Enable WinRM](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/enable-winrm.png)
+Do not close the administrative command prompt yet because it is needed in a further step.

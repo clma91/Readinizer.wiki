@@ -22,3 +22,5 @@ Do not close the administrative command prompt yet because it is needed in a fur
 The next step is to enable "Event Forwarding". Open the "Event Viewer" either by enter ``WIN + x`` or by open "Run" (``WIN + r``) and enter ``
 
 In the "Event Viewer" click on "Subscriptions" and confirm with yes.
+
+![Enable Subscriptions in the Event Viewer](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/eventvwr.png)

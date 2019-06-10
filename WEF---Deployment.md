@@ -34,3 +34,7 @@ In order for the clients to also send their events to the configured WEC, a corr
 Use the administrative command prompt and execute the following command: `wevtutil gl security`
 
 This command will give us the information about the "Security Event Log" where the permissions on the log are stored. Copy out `channelAccess` from `BAG:SYD...` through the last parenthesis and put it into a Notepad:
+
+![Information about the Security Event Log](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/securityEventLog.png)
+
+If your output does not include `(A;;0x1;;;NS)` at the end - like depicted - append it to your temporary stored one in Notepad.

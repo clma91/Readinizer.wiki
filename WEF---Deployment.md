@@ -9,7 +9,7 @@ Choose a system (preferably a "Windows Server 2012R2" or above) for the WEC.
 ## Enable WinRM
 To be able to receive events the Windows Remote Management Service (WinRM) must be enabled. 
 
-Run an administrative command prompt and execute the following command: ``winrm qc``
+Run an administrative command prompt and execute the following command:<br />``winrm qc``<br />
 
 Answer the followed two questions ``Make these changes[y/n]`` with yes.
 
@@ -145,6 +145,6 @@ This will create a XML-file with the following content:
 
 
 ## Import the subscription with a XML-file 
-   * Run an administrative command prompt and execute the following command to import a single subscription: `wecutil cs C:\path\to\filename.xml`
-   * To import multiple subscriptions defined as an XML-file run, an administrative command prompt and execute the following command:<br />`for \%f in (C:\path\to\your\subscriptions\*.xml) do  wecutil cs "\%f"`
+   * Run an administrative command prompt and execute the following command to import a single subscription:<br />`wecutil cs C:\path\to\filename.xml`<br />
+   * To import multiple subscriptions defined as an XML-file run, an administrative command prompt and execute the following command:<br />`for \%f in (C:\path\to\your\subscriptions\*.xml) do  wecutil cs "\%f"`<br />
    * The subscription "ReadinizerWEFRecommendation.xml" (see [Appendix B: ReadinizerWEFRecommendation.xml](https://github.com/clma91/Readinizer/wiki/Appendix-B:-ReadinizerWEFRecommendation.xml) which is based on [Appendix A: Event Log IDs](https://github.com/clma91/Readinizer/wiki/Appendix-A:-Event-Log-IDs)) defines event logs which should be audited with the Windows Event Collector for a better lateral movement analysis.

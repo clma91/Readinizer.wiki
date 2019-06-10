@@ -3,9 +3,9 @@ Choose a system (preferably a "Windows Server 2012R2" or above) for the WEC.
 
 
 **Note:** Keep in mind that the logs should not be made accessible to all users! In the best case, a dedicated server to which only certain users have access is used as the WEC.
-
-
-
+<\ br>
+<\ br>
+<\ br>
 ## Enable WinRM
 To be able to receive events the Windows Remote Management Service (WinRM) must be enabled. 
 

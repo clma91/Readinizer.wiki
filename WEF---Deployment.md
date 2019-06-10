@@ -49,3 +49,54 @@ The next step is to create the actual GPO. There are two settings to be configur
    * Modify the refresh interval `Refresh=n` where `n` is in seconds (e.g. `Refresh=1800` means that every 30minutes the clients will check for new subscriptions)
 
 ![Configure GPO - Define WEC](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/wecServer.png)
+
+2. Configure the log access:
+   * Edit the GPO and go to: `Computer Configuration > Policies > Admin Templates > Windows Components > Event Log Service>Security > Configure log access`
+   * Enter the temporary stored access string (`O:BAG:SYD...`)
+
+![Configure GPO - Log Access](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/logAccess.png)
+
+3. Configure the "WinRM" Service to be started automatically, so the clients are able to send their events to the WEC.
+   * Edit the GPO and go to: `Computer Configuration> Preferences > Control Panel Settings > Services`
+   * Right click on `Services` and create a new Service (`New > Service`)
+   * Set the "Startup" to "Automatic"
+   * Set the "Service action" to "Start service"
+\end{itemize}
+
+![Enable WinRM Service](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/gpoService.png)
+<br />
+<br />
+When everything is set, your GPO should look like this summary:
+
+![GPO Summary](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/gpoSettings.png)
+
+Apply this GPO to all your computers which you want to forward their events to the WEC.
+<br />
+<br />
+<br />
+# WEF Subscription
+The last step is to create a proper subscription that defines which events the clients will forward to the WEC. Therefore, a template was defined according to the bachelor thesis. The included event log IDs can be shown in the \nameref{AppendixA}. 
+
+There are two ways for defining a subscription - either you configure your subscription through the GUI or you import the subscription as a XML-file via the command line. This document describes both ways to give a good insight and to ensure maintainability when adjustments are needed.
+
+1. Define a subscription through the GUI
+   * Open the ``Event Viewer'' either by enter \lstinline|WIN + x| or by open ``Run'' (\lstinline|WIN + r|) and enter \lstinline|eventvwr|.
+   * Click ``Create Subscription'' within the tab ``Actions'' on the left hand side of the Event Viewer.
+   * Enter a proper name for your new subscription and choose if the events get pulled (``Collector initiated'') or pushed (``Source computer initiated'' - recommended).
+
+![Subscription Properties](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp1.png)
+
+   * Click on ``Select Computer Groups...'' and choose which computers should follow their events to the WEC. In our template the groups ``Domain Controllers'' and ``Domain Computers'' are included, which should cover a wide part of the Active Directory.
+
+![Subscription Computer Groups](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp2.png)
+
+   * Within the next step we will configure the query filter which defines the events that get forwarded by the subscribed clients, therefore open ``Select Events..''. Select the setting ``By log'' and then ``Security'' or whatever you want to log. Afterwards select the Event ID which you want to track. Click ``OK'' when finished.
+
+![Subscription Query Filter](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp3.png)
+
+   * The last step is to define the delivery mode. You can select between the following options:
+      * Normal: Ensures reliability and does not conserve bandwidth (batch timeout 15 minutes with 5 items)
+      * Minimize bandwidth: Ensures bandwidth (batch timout 6 hours)
+      * Minimize latency: Ensures minimal delay of event delivering
+
+![Subscription Advanced Settings](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp4.png)

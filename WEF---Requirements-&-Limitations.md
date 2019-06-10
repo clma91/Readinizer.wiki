@@ -13,13 +13,11 @@ The following limitations have been derived from microsoft \footnote{Further inf
 > * _At >100,000 lifetime WEF sources, the registry will not be readable and the WEC server will likely have to be rebuilt. <sup>1</sup>_
 
 
-\subsection{Additional Information}
-\begin{itemize}
-    \item WEF can handle VPN, RAS and DirectAccess connected clients
-    \item The clients local event log acts as a buffer in case of connection loss
-    \item Supports IPv4 and IPv6
-    \item In a Active Directory environment, WEF events are sent encrypted by default. There is no need for additional settings to encrypt the events which will be sent to the WEC. By default the events are encrypted using Kerberos (with NTLM as a fallback option).
-\end{itemize}
+# Additional Information
+* WEF can handle VPN, RAS and DirectAccess connected clients
+* The clients local event log acts as a buffer in case of connection loss
+* Supports IPv4 and IPv6
+* In a Active Directory environment, WEF events are sent encrypted by default. There is no need for additional settings to encrypt the events which will be sent to the WEC. By default the events are encrypted using Kerberos (with NTLM as a fallback option).
 
 ***
 <sup>1</sup> [Microsoft, Use Windows Event Forwarding to help with intrusion detection, February 2019](https://docs.microsoft.com/en-us/windows/security/threat-protection/use-windows-event-forwarding-to-assist-in-intrusion-detection)

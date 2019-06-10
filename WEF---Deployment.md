@@ -89,7 +89,7 @@ There are two ways for defining a subscription - either you configure your subsc
    * Click on ``Select Computer Groups...'' and choose which computers should follow their events to the WEC. In our template the groups ``Domain Controllers'' and ``Domain Computers'' are included, which should cover a wide part of the Active Directory.
 
 ![Subscription Computer Groups](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp2.png)
-
+<br />
    * Within the next step we will configure the query filter which defines the events that get forwarded by the subscribed clients, therefore open ``Select Events..''. Select the setting ``By log'' and then ``Security'' or whatever you want to log. Afterwards select the Event ID which you want to track. Click ``OK'' when finished.
 
 ![Subscription Query Filter](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp3.png)

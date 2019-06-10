@@ -50,7 +50,7 @@ The batch file is the logical component of the deployment. It checks if Sysmon i
 This piece of code checks if the service with the name Sysmon exist. If the service is not found, the errorlevel is set to 1 and the "Missing" code is executed. If the service is found, the errorlevel is set to 0 and the message Sysmon exists will display. The code continues to run and will check, as in the sector "Check the status of the service" shows, the status of the service.
 
 ### Check the status of the service
-`    FOR /F "TOKENS=3 DELIMS=: " %%S IN ('SC QUERY "Sysmon" ^| FINDSTR "STATE"') DO (
+`FOR /F "TOKENS=3 DELIMS=: " %%S IN ('SC QUERY "Sysmon" ^| FINDSTR "STATE"') DO (
         IF /I "%%S" NEQ "RUNNING" ( 
         ECHO Sysmon is not running
         GOTO StartService
@@ -63,7 +63,7 @@ This piece of code checks if the service with the name Sysmon exist. If the serv
   GOTO EOF`
 First the properties of the service are loaded and the property with the name "State" is searched. They are then provided with tokens and the third token, which contains the state, is compared with the string "Running". If the service exists, but is not yet running, the service is started with the command "net start Sysmon" and then the batch file is terminated. Otherwise the service is running and the batch file is terminated directly.
 
-###Service is missing and needs to be installed
+### Service is missing and needs to be installed
 `    :MissingInstallSysmon
     ECHO Is missing, sysmon is beeing installed
     IF NOT EXIST "C:\sysmon" (mkdir "C:\sysmon" & copy /v "\\domain.com\SYSVOL\domain.com\sysmon\config.xml" "C:\sysmon\config.xml")

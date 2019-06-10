@@ -90,8 +90,8 @@ There are two ways for defining a subscription - either you configure your subsc
       * Minimize latency: Ensures minimal delay of event delivering<br /><br />![Subscription Advanced Settings](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp4.png)<br />
 <br />
 <br />
-This settings can now be exported with the command (no administrative rights needed):<br />`wecutil gs "Subscription name" /f:xml > filename.xml`<br />
-
+This settings can now be exported with the command (no administrative rights needed):<br />``wecutil gs "Subscription name" /f:xml > filename.xml``<br />
+<br />
 This will create a XML-file with the following content:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>

@@ -1,6 +1,6 @@
 This manual is a step by step guide on how to install Sysmon on a Windows domain without the use of an automatic software deployment tool. To achieve this goal, Sysmon is deployed through Group Policy Objects.
 
-Sysmon is a monitoring service that logs events such as process creation, network connections and file access and changes. Sysmon logs events which Windows does not log and/or does this n a much more detailed way.
+Sysmon is a monitoring service that logs events such as process creation, network connections and file access and changes. Sysmon logs events which Windows does not log and/or does this in a much more detailed way.
 
 A network folder will be created to which each client has access. Three files are stored in this folder:
 * Sysmon Executable: The regular Sysmon executable.

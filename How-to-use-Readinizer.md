@@ -1,5 +1,7 @@
 # Starting the Readinizer
 Execute the Readinizer.exe as an administrator. After a few seconds the Readinizer home screen opens.
+
+# Screens
 ## Homescreen
 ![Homescreen](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/UserManual/homescreen.PNG)
 1. Provide the name of the domain that should be analyzed. If this field is left blank, the forest root domain is selected by default.

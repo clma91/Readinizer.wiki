@@ -94,9 +94,9 @@ There are two ways for defining a subscription - either you configure your subsc
 
 ![Subscription Query Filter](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp3.png)
 <br />
-   1.7 The last step is to define the delivery mode. You can select between the following options:
-      1.7.1 Normal: Ensures reliability and does not conserve bandwidth (batch timeout 15 minutes with 5 items)
-      1.7.2 Minimize bandwidth: Ensures bandwidth (batch timout 6 hours)
-      1.7.3 Minimize latency: Ensures minimal delay of event delivering
+   1.7 The last step is to define the delivery mode. You can select between the following options:<br />
+      1.7.1 Normal: Ensures reliability and does not conserve bandwidth (batch timeout 15 minutes with 5 items)<br />
+      1.7.2 Minimize bandwidth: Ensures bandwidth (batch timout 6 hours)<br />
+      1.7.3 Minimize latency: Ensures minimal delay of event delivering<br />
 
 ![Subscription Advanced Settings](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/subscriptionProp4.png)

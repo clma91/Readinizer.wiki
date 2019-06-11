@@ -22,11 +22,7 @@ Thus the encryption type RC4_HMAC_MD5 does not guarantee sufficiently strong enc
 
 This can be achieved with the following GPO setting (`Computer Configuration > Policies > Windows Settings > Security Settings > Local Policies > Security Options > Network security: Configure encryption types allowed for Kerberos`):
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.75\linewidth]{assets/kerberos-encryption.png}
-    \caption{Kerberos encryption}
-\end{figure}
+![Kerberos encryption](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/WEFManual/kerberos-encryption.png)
 
 ***
 <sup>1</sup> [K.Jaganathan, L.Zhu, J.Brezak.The RC4-HMAC Kerberos Encryption Types Used by Microsoft Windows, December 2006](https://tools.ietf.org/html/rfc4757)

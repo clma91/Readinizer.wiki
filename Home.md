@@ -12,8 +12,9 @@
    3.1 [WEF Introduction](https://github.com/clma91/Readinizer/wiki/WEF-Introduction)<br />
    3.2 [WEF Requirements & Limitations](https://github.com/clma91/Readinizer/wiki/WEF---Requirements-&-Limitations)<br />
    3.3 [WEF Deployment](https://github.com/clma91/Readinizer/wiki/WEF---Deployment)<br />
-   3.4 [Appendix A: Event Log IDs](https://github.com/clma91/Readinizer/wiki/Appendix-A:-Event-Log-IDs)<br />
-   3.5 [Appendix B: ReadinizerWEFRecommendation.xml](https://github.com/clma91/Readinizer/wiki/Appendix-B:-ReadinizerWEFRecommendation.xml)<br />
+   3.4 [WEF Encryption](https://github.com/clma91/Readinizer/wiki/WEF---Deployment)<br />
+   3.5 [Appendix A: Event Log IDs](https://github.com/clma91/Readinizer/wiki/Appendix-A:-Event-Log-IDs)<br />
+   3.6 [Appendix B: ReadinizerWEFRecommendation.xml](https://github.com/clma91/Readinizer/wiki/Appendix-B:-ReadinizerWEFRecommendation.xml)<br />
 
 
 ***

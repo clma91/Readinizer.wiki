@@ -14,9 +14,9 @@ The following list shows all encryption types and their key strength supported f
 
 Since Windows 7 and Windows Server 2008, Microsoft has disabled the weak encryption types DES_CBC_CRC and DES_CBC_MD5 by default. These encryption types are since those versions deprecated but can still be activated manually for legacy support. Although, this is definitely not recommended!
 
-The encryption type RC4_HMAC_MD5 can reach a strength of 128 bit, but both sides (client / server) must support the full-strength encryption. Otherwise the weak encryption type is used as described in RFC4757:
+The encryption type RC4_HMAC_MD5 can reach a strength of 128 bit, but both sides (client / server) must support the full-strength encryption. Otherwise the weak encryption type is used as described in RFC4757<sup>1</sup>:
 
-> _A Kerberos client and server can negotiate over key length if they are using mutual authentication.  If the client is unable to perform full-strength encryption, it may propose a key in the "subkey" field of the authenticator, using a weaker encryption type. [...]_ \cite[Section 6]{RFC4757}}
+> _A Kerberos client and server can negotiate over key length if they are using mutual authentication.  If the client is unable to perform full-strength encryption, it may propose a key in the "subkey" field of the authenticator, using a weaker encryption type. [...]_ <sup>2</sup>}
 
 Thus the encryption type RC4_HMAC_MD5 does not guarantee sufficiently strong encryption. Only the two encryption types AES128_HMAC_SHA1 and AES256_HMAC_SHA1 use a minimum key length of 128 bit. In principle, however, the strongest encryption is always automatically negotiated between both parties. Nevertheless it is recommended to only allow the two encryption types AES128_HMAC_SHA1 and AES256_HMAC_SHA1.
 
@@ -27,3 +27,7 @@ This can be achieved with the following GPO setting (`Computer Configuration > P
     \includegraphics[width=0.75\linewidth]{assets/kerberos-encryption.png}
     \caption{Kerberos encryption}
 \end{figure}
+
+***
+<sup>1</sup> [K.Jaganathan, L.Zhu, J.Brezak.The RC4-HMAC Kerberos Encryption Types Used by Microsoft Windows, December 2006](https://to ols.ietf.org/html/rfc4757)
+<sup>2</sup> [Section 6, Microsoft, Network security: Configure encryption types allowed for Kerberos, April 2017](https://docs.microsoft.com/en-us/windows/security/threat-protection/security-policy-settings/network-security-configure-encryption-types-allowed-for-kerberos)

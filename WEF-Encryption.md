@@ -29,6 +29,6 @@ This can be achieved with the following GPO setting (`Computer Configuration > P
 \end{figure}
 
 ***
-<sup>1</sup> [K.Jaganathan, L.Zhu, J.Brezak.The RC4-HMAC Kerberos Encryption Types Used by Microsoft Windows, December 2006](https://to ols.ietf.org/html/rfc4757)
+<sup>1</sup> [K.Jaganathan, L.Zhu, J.Brezak.The RC4-HMAC Kerberos Encryption Types Used by Microsoft Windows, December 2006](https://tools.ietf.org/html/rfc4757)
 
 <sup>2</sup> [Section 6, Microsoft, Network security: Configure encryption types allowed for Kerberos, April 2017](https://docs.microsoft.com/en-us/windows/security/threat-protection/security-policy-settings/network-security-configure-encryption-types-allowed-for-kerberos)

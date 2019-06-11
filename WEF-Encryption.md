@@ -16,9 +16,8 @@ Since Windows 7 and Windows Server 2008, Microsoft has disabled the weak encrypt
 
 The encryption type RC4_HMAC_MD5 can reach a strength of 128 bit, but both sides (client / server) must support the full-strength encryption. Otherwise the weak encryption type is used as described in RFC4757:
 
-\begin{quotation}
-    \textit{A Kerberos client and server can negotiate over key length if they are using mutual authentication.  If the client is unable to perform full-strength encryption, it may propose a key in the "subkey" field of the authenticator, using a weaker encryption type. [...] \cite[Section 6]{RFC4757}}
-\end{quotation}
+> _A Kerberos client and server can negotiate over key length if they are using mutual authentication.  If the client is unable to perform full-strength encryption, it may propose a key in the "subkey" field of the authenticator, using a weaker encryption type. [...]_ \cite[Section 6]{RFC4757}}
+
 Thus the encryption type RC4_HMAC_MD5 does not guarantee sufficiently strong encryption. Only the two encryption types AES128_HMAC_SHA1 and AES256_HMAC_SHA1 use a minimum key length of 128 bit. In principle, however, the strongest encryption is always automatically negotiated between both parties. Nevertheless it is recommended to only allow the two encryption types AES128_HMAC_SHA1 and AES256_HMAC_SHA1.
 
 This can be achieved with the following GPO setting (`Computer Configuration > Policies > Windows Settings > Security Settings > Local Policies > Security Options > Network security: Configure encryption types allowed for Kerberos`):

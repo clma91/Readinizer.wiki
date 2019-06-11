@@ -88,7 +88,7 @@ Now configure the general settings, give the task a name and choose a user which
 Change to the tab **Trigger**. Click on _New_ to generate a new Trigger for the task. With this settings it is checked once a day if Sysmon is installed or if there is an update.
 ![Trigger](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/SysmonManual/trigger.PNG)
 
-On the tab **Action** it is defines what to do. Click on _New_, set the _Action_ to _Start a program_ and enter the path to the sysmon-install.bat file on the domain folder.
+On the tab **Action** it is defines what to do. Click on _"New"_, set the _"Action"_ to **Start a program** and enter the path to the sysmon-install.bat file on the domain folder.
 ![Action](https://github.com/clma91/Readinizer/blob/master/Wiki/Images/SysmonManual/action.PNG)
 
 _(Optional)_ Enable the _Allow task to be run on demand_ to manually trigger the task on an computer. This makes testing easier.

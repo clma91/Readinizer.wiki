@@ -29,7 +29,7 @@ In the "Event Viewer" click on "Subscriptions" and confirm with yes.
 <br />
 <br />
 ## Group Policy Objects for the subscribers
-In order for the clients to also send their events to the configured WEC, a corresponding GPO must be defined. For the creation of this GPO, however, information is required in advance.
+In order for the clients to also send their events to the configured WEC, a corresponding Group Policy Object (GPO) must be defined. For the creation of this GPO, however, information is required in advance.
 
 Use the administrative command prompt and execute the following command:<br />`wevtutil gl security`<br />
 

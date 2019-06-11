@@ -15,6 +15,6 @@
    3.4 [WEF Encryption](https://github.com/clma91/Readinizer/wiki/WEF-Encryption)<br />
    3.5 [Appendix A: Event Log IDs](https://github.com/clma91/Readinizer/wiki/Appendix-A:-Event-Log-IDs)<br />
    3.6 [Appendix B: ReadinizerWEFRecommendation.xml](https://github.com/clma91/Readinizer/wiki/Appendix-B:-ReadinizerWEFRecommendation.xml)<br />
-
+4. [Recommended Group Policy Object](https://github.com/clma91/Readinizer/wiki/Recommended-Group-Policy)<br />
 
 ***

@@ -17,7 +17,7 @@ The following limitations have been derived from microsoft \footnote{Further inf
 * WEF can handle VPN, RAS and DirectAccess connected clients
 * The clients local event log acts as a buffer in case of connection loss
 * Supports IPv4 and IPv6
-* In a Active Directory environment, WEF events are sent encrypted by default. There is no need for additional settings to encrypt the events which will be sent to the WEC. By default the events are encrypted using Kerberos (with NTLM as a fallback option).
+* In a Active Directory environment there is no need for additional settings to encrypt the events which will be sent to the WEC. By default the events are encrypted using Kerberos (with NTLM as a fallback option). More information see \ref{Encryption} \nameref{Encryption}
 
 ***
 <sup>1</sup> [Microsoft, Use Windows Event Forwarding to help with intrusion detection, February 2019](https://docs.microsoft.com/en-us/windows/security/threat-protection/use-windows-event-forwarding-to-assist-in-intrusion-detection)
